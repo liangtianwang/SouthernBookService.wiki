@@ -9,3 +9,6 @@ get Google Container Registry image pull command
 
 docker pull gcr.io\xxxxxxxxxxxxxxxxxxxxxxx
 
+
+Get image file out:
+docker save <Image:Tag> > C:\1.tar
