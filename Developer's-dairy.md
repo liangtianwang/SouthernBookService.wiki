@@ -3,16 +3,17 @@
 
 ## 18/01/2020
 
-1. Installed docker desktop windows for local testing
-2. Docker login to pull image from Google Container Registry (under Linux mode) using google service account key (.json file)
+About docker desktop windows installation
+
+* Docker login to pull image from Google Container Registry (under Linux mode) using google service account key (.json file)
 ```
 docker login -u _json_key --password-stdin https://gcr.io < keyfile.json
 ```
-3. Pull Google Container Registry image pull command
+* Pull Google Container Registry image pull command
 ```
 docker pull gcr.io\xxxxxxxxxxxxxxxxxxxxxxx
 ```
-4. Get image file out:
+* Get image file out: 
 ```
 docker save <Image:Tag> > C:\1.tar
 ```
