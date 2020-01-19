@@ -20,7 +20,7 @@ docker run -it --rm -p 5000:80 --name southernbookservicecontainer southernbooks
 * [ Containerize a .NET Core app](https://docs.microsoft.com/en-us/dotnet/core/docker/build-container)
 * [ASP.NET Core Runtime docker image description](https://hub.docker.com/_/microsoft-dotnet-core-aspnet/)
 
-**My notes:**
+**Developer's notes:**
 * bin/object folders must be cleared from the solution because obj\project.assests.json may contain libraries based on local folder directories
 * dotnet core docker image includes only asp.net runtime, it does not need a web server as the asp.net runtime will host the .net core app. By contrast, asp.net docker image includes IIS
 * Use `FROM mcr.microsoft.com/dotnet/core/aspnet:3.1` for app image
