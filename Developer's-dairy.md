@@ -1,5 +1,5 @@
 ## 19/01/2020
-### Docker basis
+### Docker basics
 
 **Tutorial:** [Docker images for ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-3.1)
 
@@ -31,7 +31,7 @@ docker save <Image:Tag> > C:\1.tar
 ```
 
 ## 17/01/2020
-### Google Could & Github Action basis:
+### Google Could & Github Action basics:
 1. Generate a key from GKE service account, get a json key file
 2. Encode the whole json string to base64
 3. Setup GKE_KEY to the encoded code in GitHub Secret
