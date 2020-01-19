@@ -13,6 +13,10 @@ Key points:
 Key points:
 * Followed the tutorial to containerize the image I built from previous step
 * Use ` docker logs <container_id> ` to check logs
+* Changed ``
+
+Resources:
+>[ASP.NET Core Runtime docker image description](https://hub.docker.com/_/microsoft-dotnet-core-aspnet/)
 
 ## 18/01/2020
 ### Docker basics:
