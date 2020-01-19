@@ -2,6 +2,9 @@
 
 **Tutorial:** [Docker images for ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-3.1)
 
+Note:
+* bin/object folders must be cleared because obj\project.assests.json may contain libraries based on local folder directories
+
 ## 18/01/2020
 
 **Docker basis:**
