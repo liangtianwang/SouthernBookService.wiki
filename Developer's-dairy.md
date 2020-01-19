@@ -1,10 +1,10 @@
 ## 19/01/2020
-1. Build docker image locally using docker build
+
+**Tutorial:** [Docker images for ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-3.1)
 
 ## 18/01/2020
 
-About docker desktop windows installation
-
+**Docker basis:**
 * Docker login to pull image from Google Container Registry (under Linux mode) using google service account key (.json file)
 ```
 docker login -u _json_key --password-stdin https://gcr.io < keyfile.json
@@ -20,14 +20,14 @@ docker save <Image:Tag> > C:\1.tar
 
 ## 17/01/2020
 
-About Google Could setup for Github pipeline:
+**Google Could setup / Github action basis:**
 
 1. Generate a key from GKE service account, get a json key file
 2. Encode the whole json string to base64
 3. Setup GKE_KEY to the encoded code in GitHub Secret
 
 ## 16/01/2020
-
+**Project kick start**
 1. Created initial solution
 2. Pushed to GitHub
 3. Created database instance using MongoDB Atlas (Database server)
