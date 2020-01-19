@@ -2,9 +2,17 @@
 ### Docker basics
 
 * Use `docker build` to build docker image
+```
+docker build -t southernbookservice.
+```
 * Use `docker create` to create image container
-* Use `docker start` and `docker stop` to start/stop container
-* Use `docker run` to 
+```
+docker create southernbookservice
+```
+* Use `docker start` and `docker run` to start/stop container
+```
+docker run -it --rm -p 5000:80 --name southernbookservicecontainer southernbookservice
+```
 * Use ` docker logs <container_id> ` to check logs
 
 **Resources:**
@@ -16,6 +24,7 @@
 * bin/object folders must be cleared from the solution because obj\project.assests.json may contain libraries based on local folder directories
 * dotnet core docker image includes only asp.net runtime, it does not need a web server as the asp.net runtime will host the .net core app
 * By contrast, asp.net docker image includes IIS
+* Use `FROM mcr.microsoft.com/dotnet/core/aspnet:3.1` for app image
 
 ## 18/01/2020
 ### Docker basics:
