@@ -3,30 +3,29 @@
 
 **Tutorial:** [Docker images for ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-3.1)
 
-Note:
-* Followed the tutorial to build an image from Docker windows on my local machine
+Key points:
+* Use `docker build` to build docker image
+* Use `docker run` to run the image
 * bin/object folders must be cleared from the solution because obj\project.assests.json may contain libraries based on local folder directories
 
 **Tutorial:** [ Containerize a .NET Core app](https://docs.microsoft.com/en-us/dotnet/core/docker/build-container)
 
-Note:
+Key points:
 * Followed the tutorial to containerize the image I built from previous step
 * Use ` docker logs <container_id> ` to check logs
 
 ## 18/01/2020
-### Docker basis:
+### Docker basics:
 
-* Docker login to pull image from Google Container Registry (under Linux mode) using google service account key (.json file)
+* Use `docker login` to connect to Google Container Registry (under Linux mode):
 ```
 docker login -u _json_key --password-stdin https://gcr.io < keyfile.json
 ```
+keyfile.json being google service account key (.json format)
 
-* Pull Google Container Registry image pull command
-```
-docker pull gcr.io\xxxxxxxxxxxxxxxxxxxxxxx
-```
+* Use `docker pull` to get image from Google Container Registry 
 
-* Get image file out: 
+* Use 'docker save' to save images to local file:
 ```
 docker save <Image:Tag> > C:\1.tar
 ```
