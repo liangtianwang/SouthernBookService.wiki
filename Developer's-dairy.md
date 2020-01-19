@@ -1,13 +1,18 @@
 ## 19/01/2020
 
+**Docker basis**
+
 **Tutorial:** [Docker images for ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-3.1)
+
+Note:
+* Followed the tutorial to build an image from Docker windows on my local machine
+* bin/object folders must be cleared from the solution because obj\project.assests.json may contain libraries based on local folder directories
 
 **Tutorial:** [ Containerize a .NET Core app](https://docs.microsoft.com/en-us/dotnet/core/docker/build-container)
 
 Note:
-* bin/object folders must be cleared because obj\project.assests.json may contain libraries based on local folder directories
-
- * Use ` docker logs <container_id> ` to check logs
+* Followed the tutorial to containerize the image I built from previous step
+* Use ` docker logs <container_id> ` to check logs
 
 ## 18/01/2020
 
