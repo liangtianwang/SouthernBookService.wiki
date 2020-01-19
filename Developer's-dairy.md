@@ -25,11 +25,11 @@ keyfile.json being google service account key (.json format)
 
 * Use `docker pull` to get image from Google Container Registry 
 
-* Use 'docker save' to save images to local file:
+* Use `docker save` to save images to local file:
 ```
 docker save <Image:Tag> > C:\1.tar
 ```
-* Use 'docker rm' to remove an image. To remove all images, use:
+* Use `docker rm` to remove an image. To remove all images, use:
 ```
 @echo off
 FOR /f "tokens=*" %%i IN ('docker ps -aq') DO docker rm %%i
