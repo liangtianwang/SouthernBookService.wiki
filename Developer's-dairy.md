@@ -7,6 +7,8 @@
 Note:
 * bin/object folders must be cleared because obj\project.assests.json may contain libraries based on local folder directories
 
+ * Use ` docker logs <container_id> ` to check logs
+
 ## 18/01/2020
 
 **Docker basis:**
