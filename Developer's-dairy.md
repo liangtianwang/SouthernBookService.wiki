@@ -1,22 +1,21 @@
 ## 19/01/2020
 ### Docker basics
 
-**Tutorial:** [Docker images for ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-3.1)
-
-Key points:
 * Use `docker build` to build docker image
-* Use `docker run` to run the image
-* bin/object folders must be cleared from the solution because obj\project.assests.json may contain libraries based on local folder directories
-
-**Tutorial:** [ Containerize a .NET Core app](https://docs.microsoft.com/en-us/dotnet/core/docker/build-container)
-
-Key points:
-* Followed the tutorial to containerize the image I built from previous step
+* Use `docker create` to create image container
+* Use `docker start` and `docker stop` to start/stop container
+* Use `docker run` to 
 * Use ` docker logs <container_id> ` to check logs
-* Changed ``
 
-Resources:
->[ASP.NET Core Runtime docker image description](https://hub.docker.com/_/microsoft-dotnet-core-aspnet/)
+**Resources:**
+* [Docker images for ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-3.1)
+* [ Containerize a .NET Core app](https://docs.microsoft.com/en-us/dotnet/core/docker/build-container)
+* [ASP.NET Core Runtime docker image description](https://hub.docker.com/_/microsoft-dotnet-core-aspnet/)
+
+**My notes:**
+* bin/object folders must be cleared from the solution because obj\project.assests.json may contain libraries based on local folder directories
+* dotnet core docker image includes only asp.net runtime, it does not need a web server as the asp.net runtime will host the .net core app
+* By contrast, asp.net docker image includes IIS
 
 ## 18/01/2020
 ### Docker basics:
