@@ -1,5 +1,5 @@
 ## 21/01/2020
-* Reviewed [Google Kubernetes Engine - GitHub Actions](https://github.com/GoogleCloudPlatform/github-actions/tree/master/example-workflows/gke)
+* Reviewed sample github action for GKE provided by google [here](https://github.com/GoogleCloudPlatform/github-actions/tree/master/example-workflows/gke)
 ## 19/01/2020
 ### Docker basics
 
