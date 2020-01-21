@@ -1,10 +1,11 @@
 ## 21/01/2020
 * Reviewed sample github action for GKE provided by google [here](https://github.com/GoogleCloudPlatform/github-actions/tree/master/example-workflows/gke)
+* Pulled and deployed docker image in locally container and it worked
 * Followed instruction above, created GKE deployment.yml, service.yml and kustomization.yml. The Github action now run without error. However still cannot get access to the Pod for the deployed containered on GKE
 * Reviewed MongoDB commands
 * Updated MongoDB Altas IP whitelist to include my refreshed IP on my local machine
 ## 19/01/2020
-### Docker basics
+### Docker basics - build and run
 
 * Use `docker build` to build docker image
 ```
@@ -31,7 +32,7 @@ docker run -it --rm -p 5000:80 --name southernbookservicecontainer southernbooks
 * Use `FROM mcr.microsoft.com/dotnet/core/aspnet:3.1` for app image
 
 ## 18/01/2020
-### Docker basics:
+### Docker basics - login and pull
 
 * Use `docker login` to connect to Google Container Registry (under Linux mode):
 ```
