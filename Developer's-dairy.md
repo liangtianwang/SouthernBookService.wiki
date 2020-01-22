@@ -1,4 +1,4 @@
-##22/01/2020
+## 22/01/2020
 ### **HOORAY!!! GKE DEPLOYMENT WORKED!!**
 ### Steps:
 * Use `gcloud auth login` to login to google cloud
