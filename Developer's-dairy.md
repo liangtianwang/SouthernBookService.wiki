@@ -6,18 +6,13 @@
 * Use `kubectl get nodes --output wide` to get node IP
 * Use `kubectl get service <service_id> --output yaml` to get node port for the service
 * **Key point:** Use `gcloud compute firewall-rules create test-node-port --allow tcp:[NODE_PORT]` to allow external access to the port
-* Access service from `[node_ip]:[node_port]`. Note that at this point [node_ip] must be added to MongoDB Altas whitelist
+* Access service from `[node_ip]:[node_port]`. Note that at this point [node_ip] is not an static IP. Check resource for further information of setting up static IP
 
-### Use static IP for Southern Book Service
 ### Resource:
 * [Exposing applications using services](https://cloud.google.com/kubernetes-engine/docs/how-to/exposing-apps)
 * [Configuring Domain Names with Static IP Addresses](https://cloud.google.com/kubernetes-engine/docs/tutorials/configuring-domain-name-static-ip)
 * [Reserving a static external IP address](https://cloud.google.com/compute/docs/ip-addresses/reserve-static-external-ip-address#reserve_new_static)
-* [Using Cloud NAT](https://cloud.google.com/nat/docs/using-nat)
-### About Cloud NAT:
-* Created a Cloud NAT from google cloud -> Network services -> Cloud NAT
-* Use `gcloud compute routers get-status <router_name>` to get the IP address for the NAT
-* Further study required to fully understanding NAT and its use scenarios
+* [Using Cloud NAT](https://cloud.google.com/nat/docs/using-nat) - further study required to fully understanding NAT
 ## 21/01/2020
 ### GKE deployment
 * Reviewed sample github action for GKE provided by google [here](https://github.com/GoogleCloudPlatform/github-actions/tree/master/example-workflows/gke)
