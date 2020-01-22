@@ -11,9 +11,11 @@
 * Created a Cloud NAT from google cloud -> Network services -> Cloud NAT
 * Use `gcloud compute routers get-status <router_name>` to get the IP address for the NAT
 * Further study required to fully understanding NAT and its use scenarios
+### Use static IP for Southern Book Service
 ### Resource:
 * [Exposing applications using services](https://cloud.google.com/kubernetes-engine/docs/how-to/exposing-apps)
 * [Configuring Domain Names with Static IP Addresses](https://cloud.google.com/kubernetes-engine/docs/tutorials/configuring-domain-name-static-ip)
+* [Reserving a static external IP address](https://cloud.google.com/compute/docs/ip-addresses/reserve-static-external-ip-address#reserve_new_static)
 * [Using Cloud NAT](https://cloud.google.com/nat/docs/using-nat)
 
 ## 21/01/2020
