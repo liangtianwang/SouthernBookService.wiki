@@ -1,6 +1,14 @@
 ##22/01/2020
-### GKE deployment
-* Reviewed artical [Exposing applications using services](https://cloud.google.com/kubernetes-engine/docs/how-to/exposing-apps)
+### **HOORAY!!! GKE DEPLOYMENT WORKED!!**
+### Steps:
+* Use `gcloud auth login` to login to google cloud
+* Use `gcloud config set project <project_id>` to set project
+* Use `kubectl get nodes --output wide` to get node IP
+* Use `kubectl get service <service_id> --output yaml` to get node port for the service
+* Use `gcloud compute firewall-rules create test-node-port --allow tcp:[NODE_PORT]` to allow external access to the port
+* Access service from `[node_ip]:[node_port]`. Note that [node_ip] must be added to MongoDB Altas whitelist
+### Resource:
+* [Exposing applications using services](https://cloud.google.com/kubernetes-engine/docs/how-to/exposing-apps)
 
 ## 21/01/2020
 ### GKE deployment
