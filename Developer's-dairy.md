@@ -1,4 +1,9 @@
+##22/01/2020
+### GKE deployment
+* Reviewed artical [Exposing applications using services](https://cloud.google.com/kubernetes-engine/docs/how-to/exposing-apps)
+
 ## 21/01/2020
+### GKE deployment
 * Reviewed sample github action for GKE provided by google [here](https://github.com/GoogleCloudPlatform/github-actions/tree/master/example-workflows/gke)
 * Followed instruction above, created GKE deployment.yml, service.yml and kustomization.yml. The Github action now run without error. However still cannot get access to the Pod for the deployed containered on GKE
 * Reviewed MongoDB commands
