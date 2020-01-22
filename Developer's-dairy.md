@@ -6,9 +6,15 @@
 * Use `kubectl get nodes --output wide` to get node IP
 * Use `kubectl get service <service_id> --output yaml` to get node port for the service
 * Use `gcloud compute firewall-rules create test-node-port --allow tcp:[NODE_PORT]` to allow external access to the port
-* Access service from `[node_ip]:[node_port]`. Note that [node_ip] must be added to MongoDB Altas whitelist
+* Access service from `[node_ip]:[node_port]`. Note that at this point [node_ip] must be added to MongoDB Altas whitelist
+### About Cloud NAT:
+* Created a Cloud NAT from google cloud -> Network services -> Cloud NAT
+* Use `gcloud compute routers get-status <router_name>` to get the IP address for the NAT
+* Further study required to fully understanding NAT and its use scenarios
 ### Resource:
 * [Exposing applications using services](https://cloud.google.com/kubernetes-engine/docs/how-to/exposing-apps)
+* [Configuring Domain Names with Static IP Addresses](https://cloud.google.com/kubernetes-engine/docs/tutorials/configuring-domain-name-static-ip)
+* [Using Cloud NAT](https://cloud.google.com/nat/docs/using-nat)
 
 ## 21/01/2020
 ### GKE deployment
