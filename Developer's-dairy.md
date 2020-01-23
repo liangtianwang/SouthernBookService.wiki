@@ -1,3 +1,7 @@
+## 23/01/2020
+### Swagger basics
+* [ASP.NET Core web API help pages with Swagger / OpenAPI](https://docs.microsoft.com/en-us/aspnet/core/tutorials/web-api-help-pages-using-swagger?view=aspnetcore-3.1)
+
 ## 22/01/2020
 ### **HOORAY!!! GKE DEPLOYMENT WORKED!!**
 ### Steps:
