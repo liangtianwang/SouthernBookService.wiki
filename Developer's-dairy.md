@@ -1,5 +1,5 @@
 ## 26/01/2020
-* Odata installation
+* Odata basics - [ASP.NET Core OData now Available](https://devblogs.microsoft.com/odata/asp-net-core-odata-now-available/)
 ## 23/01/2020
 ### Swagger basics
 * [ASP.NET Core web API help pages with Swagger / OpenAPI](https://docs.microsoft.com/en-us/aspnet/core/tutorials/web-api-help-pages-using-swagger?view=aspnetcore-3.1)
